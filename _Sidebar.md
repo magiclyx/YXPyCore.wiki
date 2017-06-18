@@ -1,9 +1,4 @@
-# YXPyCore
-一个 Python App 的框架
-
-
-## 安装
-`pip install -r requirements`
-
-## 部署
-添加 demo.py文件
+手册
+` 说明
+    * [[关于|About_US]]
+    * [[测试|Shome-by-JFinal]]
