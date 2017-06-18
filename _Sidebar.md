@@ -1,4 +1,8 @@
-[[手册]]
-[[说明]]
-[[Test1|About_US]]
-[[T3st2|abcdefg]]
+# My menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
+
+[home]: https://github.com/myproject/wiki/Home
+[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[usermanual]: https://github.com/myproject/wiki/User-manual
