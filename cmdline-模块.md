@@ -5,12 +5,14 @@ cmdline 模块用于定义模块的命令行参数，它使用python的argparse�
 
 ##### commandline_entry
 用于定义程序入口，如:
+
 ```python
 'commandline_entry': 'yx_xcode_build.yx_xcodebuild.execute_from_upstream_module'
 ```
 
 ##### commandline_define
 用于定义程序所支持的命令列表，其中argument()函数用于包装参数，如:
+
 ```python
     'commandline_define': [
         argument('--workspace', help='指定workspace', type=str, required=True),
@@ -58,6 +60,7 @@ YXCOMMANDLINE = {
 ```
 
 一个实现了子命令的配置文件，其中build和clean两个字命令是现在xcodebuild模块中, config是其配置文件。
+
 ```python
 from yx_xcode_build import config as xcodebuild_config
 
