@@ -1,4 +1,3 @@
-# cmdline
 
 ## cmdline模块
 cmdline 模块用于定义模块的命令行参数，它使用python的argparse实现，大部分字段也直接使用了argparse中的定义。 仅仅以下字段是cmdline模块特有的:
