@@ -58,7 +58,7 @@ YXCOMMANDLINE = {
 }
 ```
 
-一个实现了子命令的配置文件，其中build和clean两个字命令是现在xcodebuild模块中, config是其配置文件。
+一个实现了子命令的配置文件，其中build和clean两个子命令是现在xcodebuild模块中, config是其配置文件。
 
 ```python
 from yx_xcode_build import config as xcodebuild_config
