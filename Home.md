@@ -1,3 +1,8 @@
-##utility模块
+## YXPyCore
+#### 一个 Python App 的框架
 
-包含了很多内置的工具类函数，包括python语法扩展，常量，运行时封装，迭代器等。 具体内容直接查看代码
+## Python
+#### 支持Python2 和 Python3
+
+## 安装
+#### pip install -r requirements
