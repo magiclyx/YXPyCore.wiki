@@ -20,7 +20,7 @@ cmdline 模块用于定义模块的命令行参数，它使用python的argparse�
 ```
 
 
-很多时候，希望支持自命令模式，像 git pull --rebase 这样。如果commandline_define后面跟的是一个字典而不是参数列表，则表明程序是一些自命令的集合, 如:
+很多时候，希望支持子命令模式，像 git pull --rebase 这样。如果commandline_define后面跟的是一个字典而不是参数列表，则表明程序是一些自命令的集合, 如:
 
 ```python
     'commandline_define': {
