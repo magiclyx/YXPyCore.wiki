@@ -2,7 +2,7 @@
 
 #### 基本
 * [部署](https://github.com/magiclyx/YXPyCore/wiki/部署)
-* [配置](https://github.com/magiclyx/YXPyCore/wiki/基本配置)
+* [基本配置](https://github.com/magiclyx/YXPyCore/wiki/基本配置)
 
 #### 核心模块
 * [settings模块](https://github.com/magiclyx/YXPyCore/wiki/settings模块)
