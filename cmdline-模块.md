@@ -9,6 +9,14 @@ cmdline 模块用于定义模块的命令行参数，它使用python的argparse�
 'commandline_entry': 'yx_xcode_build.yx_xcodebuild.execute_from_upstream_module'
 ```
 
+函数入口。 参数是xxx，在配置文件argument()中配置的参数，会成为cmdline的属性
+```python
+#入口函数定义
+def execute_from_upstream_module(cmdline):
+    print(cmdline.参数A)
+    print(codline.参数B)
+```
+
 ### commandline_define
 用于定义程序所支持的命令列表，其中argument()函数用于包装参数，如:
 
